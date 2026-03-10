@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>윤희운 - 웹 명함</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="banner"></div>
+    <div class="container">
+        <div class="card">
+            <!-- 프로필 이미지 -->
+            <div class="profile-section">
+                <div class="avatar">
+                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <!-- 얼굴 배경 -->
+                        <circle cx="50" cy="50" r="35" fill="#D4A574"/>
+                        
+                        <!-- 왼쪽 안경 -->
+                        <rect x="25" y="40" width="16" height="16" rx="2" fill="none" stroke="#333" stroke-width="2.5"/>
+                        
+                        <!-- 오른쪽 안경 -->
+                        <rect x="59" y="40" width="16" height="16" rx="2" fill="none" stroke="#333" stroke-width="2.5"/>
+                        
+                        <!-- 안경 다리 -->
+                        <line x1="41" y1="48" x2="59" y2="48" stroke="#333" stroke-width="2"/>
+                        
+                        <!-- 왼쪽 눈 -->
+                        <circle cx="33" cy="48" r="2" fill="#000"/>
+                        
+                        <!-- 오른쪽 눈 -->
+                        <circle cx="67" cy="48" r="2" fill="#000"/>
+                        
+                        <!-- 코 -->
+                        <line x1="50" y1="50" x2="50" y2="58" stroke="#9D7E6B" stroke-width="2" stroke-linecap="round"/>
+                        
+                        <!-- 입 -->
+                        <path d="M 42 65 Q 50 68 58 65" stroke="#9D7E6B" stroke-width="2" fill="none" stroke-linecap="round"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- 정보 섹션 -->
+            <div class="info-section">
+                <h1 class="name">윤희운</h1>
+                <p class="title">공주대학교 지리학과</p>
+                <p class="intro">새로운 가능성을 탐구하는 지리학 학생입니다.</p>
+            </div>
+
+            <!-- 연락처 섹션 -->
+            <div class="contact-section">
+                <div class="contact-item">
+                    <span class="icon">✉</span>
+                    <a href="mailto:gmldns009@gmail.com">gmldns009@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <span class="icon">☎</span>
+                    <a href="tel:010-9592-9020">010-9592-9020</a>
+                </div>
+            </div>
+
+            <!-- 하단 데코레이션 -->
+            <div class="decoration-line"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
